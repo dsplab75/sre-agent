@@ -1,0 +1,58 @@
+{"service":"checkout-api","ts":"2026-02-25T14:04:55Z","level":"info","msg":"Deployment v2.4.0 running stable, all health checks passing","span":"deploy-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:02Z","level":"info","msg":"Initiating rolling deployment of checkout-api v2.4.1","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:15Z","level":"info","msg":"Pod checkout-api-7f8b9c6d4-xk2mn started with image checkout-api:v2.4.1","span":"k8s-scheduler","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:18Z","level":"info","msg":"Pod checkout-api-7f8b9c6d4-pl3qr started with image checkout-api:v2.4.1","span":"k8s-scheduler","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:25Z","level":"info","msg":"Health check passed for pod checkout-api-7f8b9c6d4-xk2mn","span":"readiness-probe","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:30Z","level":"info","msg":"Rolling deployment 50% complete, 3/6 pods upgraded to v2.4.1","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:05:45Z","level":"info","msg":"Rolling deployment 100% complete, all pods running v2.4.1","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:01Z","level":"info","msg":"Processing checkout request for order ord_8a3f2c","span":"checkout-handler","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:05Z","level":"warn","msg":"Database connection pool utilization at 78%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:12Z","level":"info","msg":"Payment validation started for order ord_8a3f2c","span":"payment-validator","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:18Z","level":"warn","msg":"Database connection pool utilization at 85%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:22Z","level":"error","msg":"Timeout waiting for database connection from pool","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:25Z","level":"warn","msg":"Database connection pool utilization at 92%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:28Z","level":"error","msg":"Failed to validate payment for order ord_9b4e1d","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:32Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:35Z","level":"error","msg":"Timeout waiting for database connection from pool","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:38Z","level":"warn","msg":"Database connection pool utilization at 96%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:06:42Z","level":"error","msg":"Failed to validate payment for order ord_3c7f8a","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:45Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:48Z","level":"error","msg":"Timeout waiting for database connection from pool","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:52Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:06:55Z","level":"warn","msg":"Database connection pool utilization at 100%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:07:00Z","level":"error","msg":"CRITICAL: Database connection pool fully exhausted, all 50 connections in use","span":"db-pool-monitor","error":"PoolExhaustionAlert: 50/50 connections occupied, 23 requests queued"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:05Z","level":"error","msg":"Multiple checkout failures detected, error rate exceeding threshold","span":"circuit-breaker","error":"ErrorRateThresholdExceeded: 45% error rate over last 60s (threshold: 5%)"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:08Z","level":"error","msg":"Timeout waiting for database connection from pool","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:12Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:15Z","level":"error","msg":"Failed to validate payment for order ord_5d2a9e","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:20Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:25Z","level":"error","msg":"PagerDuty alert triggered: checkout-api error rate critical","span":"alertmanager","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:07:30Z","level":"error","msg":"Timeout waiting for database connection from pool","span":"payment-validator","error":"ConnectionPoolExhaustedException: no available connections after 5000ms timeout"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:35Z","level":"error","msg":"Connection leak detected: payment_validation_v2 acquiring connections without release","span":"db-pool-monitor","error":"ConnectionLeakWarning: span=payment-validator, acquired=47, released=3 in last 120s"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:40Z","level":"error","msg":"Checkout request failed with 500 status","span":"checkout-handler","error":"InternalServerError: payment validation failed - connection pool exhausted"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:45Z","level":"error","msg":"Circuit breaker OPEN for payment-validator, rejecting requests","span":"circuit-breaker","error":"CircuitBreakerOpen: too many failures in payment-validator (52 failures in 120s)"}
+{"service":"checkout-api","ts":"2026-02-25T14:07:50Z","level":"error","msg":"Checkout request rejected by circuit breaker","span":"checkout-handler","error":"CircuitBreakerOpen: payment-validator circuit is open"}
+{"service":"checkout-api","ts":"2026-02-25T14:08:00Z","level":"error","msg":"Checkout request rejected by circuit breaker","span":"checkout-handler","error":"CircuitBreakerOpen: payment-validator circuit is open"}
+{"service":"checkout-api","ts":"2026-02-25T14:08:15Z","level":"error","msg":"Checkout request rejected by circuit breaker","span":"checkout-handler","error":"CircuitBreakerOpen: payment-validator circuit is open"}
+{"service":"checkout-api","ts":"2026-02-25T14:08:30Z","level":"error","msg":"Checkout request rejected by circuit breaker","span":"checkout-handler","error":"CircuitBreakerOpen: payment-validator circuit is open"}
+{"service":"checkout-api","ts":"2026-02-25T14:09:00Z","level":"info","msg":"On-call engineer acknowledged PagerDuty alert","span":"alertmanager","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:09:15Z","level":"info","msg":"Investigating connection pool exhaustion, correlating with recent deploy v2.4.1","span":"incident-response","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:09:30Z","level":"error","msg":"Checkout request rejected by circuit breaker","span":"checkout-handler","error":"CircuitBreakerOpen: payment-validator circuit is open"}
+{"service":"checkout-api","ts":"2026-02-25T14:10:00Z","level":"info","msg":"Root cause identified: payment_validation_v2 function in v2.4.1 missing db connection close() in error path","span":"incident-response","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:10:30Z","level":"info","msg":"Decision: rollback to v2.4.0","span":"incident-response","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:11:00Z","level":"info","msg":"Initiating rollback deployment to checkout-api v2.4.0","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:11:15Z","level":"info","msg":"Pod checkout-api-6e7a8b5c3-nm4wp started with image checkout-api:v2.4.0","span":"k8s-scheduler","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:11:30Z","level":"info","msg":"Rolling rollback 50% complete, 3/6 pods reverted to v2.4.0","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:11:45Z","level":"info","msg":"Rolling rollback 100% complete, all pods running v2.4.0","span":"deploy-controller","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:12:00Z","level":"info","msg":"Database connection pool utilization dropping: 85%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:12:15Z","level":"info","msg":"Database connection pool utilization: 62%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:12:30Z","level":"info","msg":"Circuit breaker HALF-OPEN, allowing test requests","span":"circuit-breaker","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:12:45Z","level":"info","msg":"Database connection pool utilization: 38%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:13:00Z","level":"info","msg":"Payment validation succeeded for test order ord_test_1","span":"payment-validator","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:13:15Z","level":"info","msg":"Circuit breaker CLOSED, resuming normal traffic","span":"circuit-breaker","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:13:30Z","level":"info","msg":"Database connection pool utilization: 25%","span":"db-pool-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:13:45Z","level":"info","msg":"Error rate returned to normal: 0.2%","span":"health-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:14:00Z","level":"info","msg":"All health checks passing, checkout-api v2.4.0 stable","span":"health-monitor","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:15:00Z","level":"info","msg":"Incident resolved, checkout-api fully recovered after rollback to v2.4.0","span":"incident-response","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:16:00Z","level":"info","msg":"Post-incident: 847 checkout requests failed during incident window (14:06-14:13)","span":"incident-response","error":""}
+{"service":"checkout-api","ts":"2026-02-25T14:17:00Z","level":"info","msg":"Post-incident: estimated revenue impact $42,350 based on average order value","span":"incident-response","error":""}

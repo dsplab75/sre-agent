@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "sre_first_responder": {
+      "command": "/Users/ben/Development/Projects/sre-agent/.venv/bin/python",
+      "args": [
+        "/Users/ben/Development/Projects/sre-agent/mcp_server/src/server.py",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

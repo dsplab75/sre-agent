@@ -1,0 +1,21 @@
+{"ts": "2026-02-26T02:19:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t0", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:20:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t1", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:21:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t2", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:22:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t3", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:23:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t4", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:24:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t5", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:25:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t6", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:26:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t7", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:27:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t8", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:28:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t9", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:29:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t10", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:30:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t11", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:31:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t12", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:32:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t13", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:33:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t14", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:34:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t15", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:35:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t16", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:36:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t17", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:37:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t18", "span": "chargeCard", "status": 502}
+{"ts": "2026-02-26T02:38:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t19", "span": "handler", "status": 200}
+{"ts": "2026-02-26T02:39:00Z", "service": "checkout-api", "level": "ERROR", "msg": "payment-gateway timeout after 2000ms", "trace_id": "t20", "span": "chargeCard", "status": 502}

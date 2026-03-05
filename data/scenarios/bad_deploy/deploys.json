@@ -1,0 +1,39 @@
+[
+  {
+    "service": "checkout-api",
+    "ts": "2026-02-25T13:45:00Z",
+    "version": "v2.4.0",
+    "status": "success",
+    "author": "ci-pipeline",
+    "commit": "a1b2c3d",
+    "commit_message": "fix: correct tax calculation for EU orders",
+    "rollback": false
+  },
+  {
+    "service": "checkout-api",
+    "ts": "2026-02-25T14:05:02Z",
+    "version": "v2.4.1",
+    "status": "success",
+    "author": "ci-pipeline",
+    "commit": "e4f5g6h",
+    "commit_message": "feat: add payment validation v2 with enhanced fraud checks",
+    "rollback": false,
+    "changelog": [
+      "Replaced payment_validation_v1 with payment_validation_v2",
+      "Added new fraud detection heuristics",
+      "Updated database queries for payment verification",
+      "New dependency: fraud-detection-sdk v3.2.0"
+    ]
+  },
+  {
+    "service": "checkout-api",
+    "ts": "2026-02-25T14:11:00Z",
+    "version": "v2.4.0",
+    "status": "success",
+    "author": "oncall-engineer",
+    "commit": "a1b2c3d",
+    "commit_message": "ROLLBACK: revert to v2.4.0 due to connection pool exhaustion",
+    "rollback": true,
+    "rollback_reason": "v2.4.1 caused database connection pool exhaustion due to missing connection.close() in payment_validation_v2 error handling path"
+  }
+]

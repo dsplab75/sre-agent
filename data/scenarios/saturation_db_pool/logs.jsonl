@@ -1,0 +1,26 @@
+{"ts": "2026-02-25T23:49:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t0", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:50:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t1", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:51:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t2", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:52:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t3", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:53:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t4", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-25T23:54:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t5", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:55:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t6", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-25T23:56:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t7", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:57:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t8", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-25T23:58:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t9", "span": "handler", "status": 200}
+{"ts": "2026-02-25T23:59:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t10", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:00:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t11", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:01:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t12", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:02:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t13", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:03:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t14", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:04:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t15", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:05:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t16", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:06:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t17", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:07:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t18", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:08:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t19", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:09:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t20", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:10:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t21", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:11:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t22", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:12:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t23", "span": "handler", "status": 200}
+{"ts": "2026-02-26T00:13:00Z", "service": "checkout-api", "level": "ERROR", "msg": "DBPoolExhausted: wait timeout acquiring connection", "trace_id": "t24", "span": "dbQuery", "status": 500}
+{"ts": "2026-02-26T00:14:00Z", "service": "checkout-api", "level": "INFO", "msg": "request handled", "trace_id": "t25", "span": "handler", "status": 200}
