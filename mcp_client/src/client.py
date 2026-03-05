@@ -1,5 +1,5 @@
 """
-Nova MCP Client - Interactive MCP client with configurable transport options.
+SRE Agent MCP Client - Interactive MCP client with configurable transport options.
 
 Usage:
     # In-memory transport (default - MCP server runs in same process)

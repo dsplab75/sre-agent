@@ -33,7 +33,7 @@ class Settings(BaseSettings):
     )
 
     # Server settings
-    server_name: str = Field(default="Nova Research MCP Server", description="The name of the server")
+    server_name: str = Field(default="SRE Agent MCP Server", description="The name of the server")
     server_version: str = Field(default="0.1.0", description="The version of the server")
     log_level: int = Field(default=logging.INFO, alias="LOG_LEVEL", description="The log level")
     log_level_dependencies: int = Field(
