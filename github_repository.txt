@@ -1,1 +1,1 @@
-GitHub Repository: https://github.com/your-username/your-project-name
+GitHub Repository: https://github.com/benmoggee/sre-agent.git
