@@ -2,7 +2,7 @@
 
 import logging
 
-from settings import settings
+from mcp_client.src.settings import settings
 
 
 def configure_logging():

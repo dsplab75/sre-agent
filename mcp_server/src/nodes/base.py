@@ -4,6 +4,7 @@
 from abc import ABC, abstractmethod
 from typing import Any
 
+from mcp_server.src.app.ports import SreToolGatewayPort
 from mcp_server.src.entities.tasks import Task
 from mcp_server.src.entities.workers import WorkerResult, WorkerStatus
 
@@ -12,6 +13,9 @@ class BaseWorker(ABC):
     """Each subclass handles exactly one tool name."""
 
     tool_name: str  # must match Task.tool values from the orchestrator
+
+    def __init__(self, tool_gateway: SreToolGatewayPort):
+        self.tool_gateway = tool_gateway
 
     @abstractmethod
     async def run(self, task: Task, context_id: str) -> WorkerResult:

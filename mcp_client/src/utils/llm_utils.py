@@ -5,7 +5,7 @@ from typing import Any, List
 from google import genai
 from google.genai import types
 
-from settings import settings
+from mcp_client.src.settings import settings
 from mcp_client.src.utils.opik_handler import track_genai_client
 
 

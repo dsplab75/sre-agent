@@ -22,10 +22,10 @@ class PhaseRunner:
     for dependency resolution.
     """
 
-    def __init__(self, plan: IncidentTriagePlan, context_id: str, registry: WorkerRegistry | None = None) -> None:
+    def __init__(self, plan: IncidentTriagePlan, context_id: str, registry: WorkerRegistry) -> None:
         self.plan = plan
         self.context_id = context_id
-        self.registry = registry or WorkerRegistry()
+        self.registry = registry
         self.runner = TaskRunner(self.registry, context_id)
 
     async def execute(self) -> dict[str, WorkerResult]:

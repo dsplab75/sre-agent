@@ -15,12 +15,9 @@ class PatchGenerateWorker(BaseWorker):
         original = params.get("original_text", "")
         updated = params.get("updated_text", "")
         filename = params.get("filename", "RUNBOOK.md")
-
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.patch_generate,
+                self.tool_gateway.patch_generate,
                 original_text=original,
                 updated_text=updated,
                 filename=filename,

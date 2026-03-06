@@ -13,12 +13,9 @@ class MetricsQueryWorker(BaseWorker):
     async def run(self, task: Task, context_id: str) -> WorkerResult:
         params = self._params(task)
         metric_name = params.get("metric") or params.get("metric_name") or "http_response_total"
-
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.metrics_query,
+                self.tool_gateway.metrics_query,
                 context_id=context_id,
                 metric_name=metric_name,
             )

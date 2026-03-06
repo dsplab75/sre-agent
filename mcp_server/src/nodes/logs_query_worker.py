@@ -17,12 +17,9 @@ class LogsQueryWorker(BaseWorker):
         params = self._params(task)
         query = params.get("query", f"level:ERROR service:{params.get('service', '')}")
         limit = int(params.get("limit", "200"))
-
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.logs_query,
+                self.tool_gateway.logs_query,
                 context_id=context_id,
                 query=query,
                 limit=limit,

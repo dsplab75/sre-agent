@@ -1,15 +1,13 @@
 import re
 
 from loguru import logger
-from google.genai import types
 
-from mcp_server.src.config.settings import get_settings
+from mcp_server.src.app.ports import LanguageModelPort
 from mcp_server.src.entities.hypothesis import Hypothesis
 from mcp_server.src.entities.incident_triage_plan import IncidentTriagePlan
 from mcp_server.src.entities.prior_probability import PriorProbability
 from mcp_server.src.entities.severity import Severity
 from mcp_server.src.entities.tasks import Task, TaskParameter
-from mcp_server.src.prompts.prompt_orchestrator import prompt_orchestrator
 
 
 def _build_offline_task_plan(query: str) -> IncidentTriagePlan:
@@ -113,27 +111,26 @@ def _build_offline_task_plan(query: str) -> IncidentTriagePlan:
     )
 
 
-def orchestrator(query: str) -> IncidentTriagePlan:
+def orchestrator(
+    query: str,
+    *,
+    model_gateway: LanguageModelPort,
+    model_id: str,
+    prompt_template: str,
+    enable_offline_fallback: bool,
+) -> IncidentTriagePlan:
     """Break down a query into structured triage tasks."""
-    prompt = prompt_orchestrator.format(query=query)
-    config = types.GenerateContentConfig(
-        response_mime_type="application/json",
-        response_schema=IncidentTriagePlan,
-    )
-
-    settings = get_settings()
+    prompt = prompt_template.format(query=query)
 
     try:
-        from mcp_server.src.models.get_model import client
-
-        response = client.models.generate_content(
-            model=settings.MODEL_ID,
-            contents=prompt,
-            config=config,
+        plan = model_gateway.generate_json(
+            model_id=model_id,
+            prompt=prompt,
+            response_schema=IncidentTriagePlan,
         )
-        return response.parsed
+        return plan
     except Exception as exc:
-        if not settings.ORCHESTRATOR_ENABLE_OFFLINE_FALLBACK:
+        if not enable_offline_fallback:
             raise
 
         logger.warning("Orchestrator LLM unavailable; using offline fallback task plan. reason={}", exc)

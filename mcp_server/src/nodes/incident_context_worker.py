@@ -12,10 +12,8 @@ class IncidentContextWorker(BaseWorker):
 
     async def run(self, task: Task, context_id: str) -> WorkerResult:
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.incident_get_context,
+                self.tool_gateway.incident_get_context,
                 context_id=context_id,
             )
             finding = "Incident context retrieved successfully"

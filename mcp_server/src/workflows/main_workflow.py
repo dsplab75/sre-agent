@@ -1,7 +1,15 @@
 from mcp_server.src.app.orchestrator import orchestrator
 from mcp_server.src.app.phase_runner import PhaseRunner
 from mcp_server.src.app.synthesizer import synthesizer
+from mcp_server.src.app.worker_registry import WorkerRegistry
 from mcp_server.src.config.settings import get_settings
+from mcp_server.src.infrastructure.gateways import (
+    GeminiLanguageModelGateway,
+    PatchApprovalStoreGateway,
+    SreGuardianToolGateway,
+)
+from mcp_server.src.prompts.prompt_orchestrator import prompt_orchestrator
+from mcp_server.src.prompts.prompt_synthesizer import prompt_synthesizer
 from mcp_server.src.utils import pretty_print
 import inspect
 from typing import Any, Callable
@@ -44,7 +52,15 @@ async def process_user_query(
         progress_callback,
         {"stage": "orchestrator", "progress": 20, "message": "Running orchestrator"},
     )
-    plan = orchestrator(user_query)
+    settings = get_settings()
+    llm_gateway = GeminiLanguageModelGateway.from_default_client()
+    plan = orchestrator(
+        user_query,
+        model_gateway=llm_gateway,
+        model_id=settings.MODEL_ID,
+        prompt_template=prompt_orchestrator,
+        enable_offline_fallback=settings.ORCHESTRATOR_ENABLE_OFFLINE_FALLBACK,
+    )
     if not plan.task_plan:
         if render_output:
             print("Orchestrator did not return any tasks. Exiting.")
@@ -75,9 +91,14 @@ async def process_user_query(
         progress_callback,
         {"stage": "workers", "progress": 50, "message": "Executing worker phases"},
     )
-    scenario = get_settings().SRE_SAMPLE_SCENARIO.strip() or "bad_deploy"
+    scenario = settings.SRE_SAMPLE_SCENARIO.strip() or "bad_deploy"
     context_id = f"incident-{scenario.replace(' ', '_')}"
-    runner = PhaseRunner(plan, context_id=context_id)
+    tool_gateway = SreGuardianToolGateway()
+    runner = PhaseRunner(
+        plan,
+        context_id=context_id,
+        registry=WorkerRegistry(tool_gateway),
+    )
     results = await runner.execute()
 
     await _emit_progress(
@@ -97,6 +118,10 @@ async def process_user_query(
     synthesis = synthesizer(
         plan=plan,
         worker_results=results.values(),
+        approval_store=PatchApprovalStoreGateway(),
+        model_gateway=llm_gateway,
+        model_id=settings.MODEL_ID,
+        prompt_template=prompt_synthesizer,
         human_approval=human_approval,
         approved_by=approved_by,
     )

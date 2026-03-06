@@ -12,12 +12,9 @@ class RunbookGetWorker(BaseWorker):
 
     async def run(self, task: Task, context_id: str) -> WorkerResult:
         runbook_id = self._params(task).get("runbook_id", "")
-
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.runbooks_get_tool,
+                self.tool_gateway.runbooks_get,
                 context_id=context_id,
                 runbook_id=runbook_id,
             )

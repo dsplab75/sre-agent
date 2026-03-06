@@ -5,11 +5,9 @@ import re
 from datetime import datetime, timezone
 from typing import Iterable
 
+from mcp_server.src.app.ports import ApprovalStorePort, LanguageModelPort
 from mcp_server.src.entities.incident_triage_plan import IncidentTriagePlan
 from mcp_server.src.entities.workers import WorkerResult, WorkerStatus
-from mcp_server.src.prompts.prompt_synthesizer import prompt_synthesizer
-from mcp_server.src.config.settings import get_settings
-from mcp_server.src.utils.approval_store import apply_approved_patch, create_patch_proposal, set_patch_approval
 
 
 def _render_runbook(service: str) -> str:
@@ -76,16 +74,26 @@ def _extract_json_block(text: str) -> str:
     return cleaned.strip()
 
 
-def _llm_synthesize(plan: IncidentTriagePlan, results: list[WorkerResult]) -> tuple[dict, list[str]]:
+def _llm_synthesize(
+    plan: IncidentTriagePlan,
+    results: list[WorkerResult],
+    *,
+    model_gateway: LanguageModelPort | None,
+    model_id: str | None,
+    prompt_template: str | None,
+) -> tuple[dict, list[str]]:
+    if model_gateway is None or model_id is None or prompt_template is None:
+        return _build_deterministic_report(plan, results)
+
     plan_json = json.dumps(plan.model_dump(), indent=2)
     results_json = json.dumps([r.model_dump(mode="json") for r in results], indent=2, default=str)
-    prompt = prompt_synthesizer.replace("{plan_json}", plan_json).replace("{results_json}", results_json)
+    prompt = prompt_template.replace("{plan_json}", plan_json).replace("{results_json}", results_json)
 
     try:
-        from mcp_server.src.models.get_model import client  # lazy import to avoid module-level API key requirement
-
-        response = client.models.generate_content(model=get_settings().MODEL_ID, contents=prompt)
-        raw_text = getattr(response, "text", "") or ""
+        raw_text = model_gateway.generate_text(
+            model_id=model_id,
+            prompt=prompt,
+        )
         parsed = json.loads(_extract_json_block(raw_text))
         report = {
             "incident_summary": parsed.get("incident_summary", plan.incident_summary),
@@ -124,6 +132,10 @@ def _to_actions(results: list[WorkerResult]) -> list[dict[str, str]]:
 def synthesizer(
     plan: IncidentTriagePlan,
     worker_results: Iterable[WorkerResult],
+    approval_store: ApprovalStorePort,
+    model_gateway: LanguageModelPort | None = None,
+    model_id: str | None = None,
+    prompt_template: str | None = None,
     human_approval: bool | None = None,
     approved_by: str | None = None,
 ) -> dict:
@@ -141,7 +153,7 @@ def synthesizer(
     runbook_filename = f"runbooks/{service}-rollback.md"
     runbook_content = _render_runbook(service)
 
-    proposal = create_patch_proposal(
+    proposal = approval_store.create_patch_proposal(
         filename=runbook_filename,
         updated_text=runbook_content,
         original_text="",
@@ -157,7 +169,7 @@ def synthesizer(
     }
 
     if human_approval is not None:
-        decision = set_patch_approval(
+        decision = approval_store.set_patch_approval(
             proposal_id=proposal["proposal_id"],
             approved=human_approval,
             approved_by=approved_by,
@@ -165,14 +177,20 @@ def synthesizer(
         approval_state["approved"] = decision["approved"]
         approval_state["status"] = "approved_ready_to_apply" if decision["approved"] else "rejected_do_not_apply"
         if human_approval:
-            applied = apply_approved_patch(proposal["proposal_id"])
+            applied = approval_store.apply_approved_patch(proposal_id=proposal["proposal_id"])
             approval_state["applied"] = True
             approval_state["applied_path"] = applied["applied_path"]
             approval_state["applied_at"] = applied["applied_at"]
         else:
             approval_state["applied"] = False
 
-    incident_report, next_actions = _llm_synthesize(plan, results)
+    incident_report, next_actions = _llm_synthesize(
+        plan,
+        results,
+        model_gateway=model_gateway,
+        model_id=model_id,
+        prompt_template=prompt_template,
+    )
     if not next_actions:
         next_actions = [
             "Review incident report evidence with on-call engineer.",

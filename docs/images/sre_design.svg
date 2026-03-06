@@ -1,0 +1,252 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" viewBox="-1697 -92 895 729" width="895" height="729">
+  <defs>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+    <marker orient="auto" overflow="visible" markerUnits="strokeWidth" id="FilledArrow_Marker_2" stroke-linejoin="miter" stroke-miterlimit="10" viewBox="-1 -4 10 8" markerWidth="10" markerHeight="8" color="black">
+      <g>
+        <path d="M 8 0 L 0 -3 L 0 3 Z" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+      </g>
+    </marker>
+  </defs>
+  <g id="Canvas_15" stroke-opacity="1" fill="none" stroke="none" stroke-dasharray="none" fill-opacity="1">
+    <title>Canvas 15</title>
+    <rect fill="white" x="-1697" y="-92" width="895" height="729"/>
+    <g id="Canvas_15_Layer_1">
+      <title>Layer 1</title>
+      <g id="Graphic_51">
+        <path d="M -1364 17.343994 L -1241 17.343994 C -1238.7909 17.343994 -1237 19.134855 -1237 21.343994 L -1237 72.34399 C -1237 74.55313 -1238.7909 76.34399 -1241 76.34399 L -1364 76.34399 C -1366.2091 76.34399 -1368 74.55313 -1368 72.34399 L -1368 21.343994 C -1368 19.134855 -1366.2091 17.343994 -1364 17.343994 Z" fill="#ffc0ff"/>
+        <path d="M -1364 17.343994 L -1241 17.343994 C -1238.7909 17.343994 -1237 19.134855 -1237 21.343994 L -1237 72.34399 C -1237 74.55313 -1238.7909 76.34399 -1241 76.34399 L -1364 76.34399 C -1366.2091 76.34399 -1368 74.55313 -1368 72.34399 L -1368 21.343994 C -1368 19.134855 -1366.2091 17.343994 -1364 17.343994 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 28.395996)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="19.156" y="15" xml:space="preserve">Logs Query</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_50">
+        <path d="M -1364 103.344 L -1241 103.344 C -1238.7909 103.344 -1237 105.13486 -1237 107.344 L -1237 158.344 C -1237 160.55313 -1238.7909 162.344 -1241 162.344 L -1364 162.344 C -1366.2091 162.344 -1368 160.55313 -1368 158.344 L -1368 107.344 C -1368 105.13486 -1366.2091 103.344 -1364 103.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 103.344 L -1241 103.344 C -1238.7909 103.344 -1237 105.13486 -1237 107.344 L -1237 158.344 C -1237 160.55313 -1238.7909 162.344 -1241 162.344 L -1364 162.344 C -1366.2091 162.344 -1368 160.55313 -1368 158.344 L -1368 107.344 C -1368 105.13486 -1366.2091 103.344 -1364 103.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 114.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="10.268" y="15" xml:space="preserve">Metrics Query</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_49">
+        <path d="M -1364 189.344 L -1241 189.344 C -1238.7909 189.344 -1237 191.13486 -1237 193.344 L -1237 244.344 C -1237 246.55313 -1238.7909 248.344 -1241 248.344 L -1364 248.344 C -1366.2091 248.344 -1368 246.55313 -1368 244.344 L -1368 193.344 C -1368 191.13486 -1366.2091 189.344 -1364 189.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 189.344 L -1241 189.344 C -1238.7909 189.344 -1237 191.13486 -1237 193.344 L -1237 244.344 C -1237 246.55313 -1238.7909 248.344 -1241 248.344 L -1364 248.344 C -1366.2091 248.344 -1368 246.55313 -1368 244.344 L -1368 193.344 C -1368 191.13486 -1366.2091 189.344 -1364 189.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 200.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="16.492" y="15" xml:space="preserve">Deploys List</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_48">
+        <path d="M -1364 275.344 L -1241 275.344 C -1238.7909 275.344 -1237 277.13486 -1237 279.344 L -1237 330.344 C -1237 332.55313 -1238.7909 334.344 -1241 334.344 L -1364 334.344 C -1366.2091 334.344 -1368 332.55313 -1368 330.344 L -1368 279.344 C -1368 277.13486 -1366.2091 275.344 -1364 275.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 275.344 L -1241 275.344 C -1238.7909 275.344 -1237 277.13486 -1237 279.344 L -1237 330.344 C -1237 332.55313 -1238.7909 334.344 -1241 334.344 L -1364 334.344 C -1366.2091 334.344 -1368 332.55313 -1368 330.344 L -1368 279.344 C -1368 277.13486 -1366.2091 275.344 -1364 275.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 286.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="17.092" y="15" xml:space="preserve">Context Get</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_47">
+        <path d="M -1364 361.344 L -1241 361.344 C -1238.7909 361.344 -1237 363.13486 -1237 365.344 L -1237 416.344 C -1237 418.55313 -1238.7909 420.344 -1241 420.344 L -1364 420.344 C -1366.2091 420.344 -1368 418.55313 -1368 416.344 L -1368 365.344 C -1368 363.13486 -1366.2091 361.344 -1364 361.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 361.344 L -1241 361.344 C -1238.7909 361.344 -1237 363.13486 -1237 365.344 L -1237 416.344 C -1237 418.55313 -1238.7909 420.344 -1241 420.344 L -1364 420.344 C -1366.2091 420.344 -1368 418.55313 -1368 416.344 L -1368 365.344 C -1368 363.13486 -1366.2091 361.344 -1364 361.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 372.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x=".78" y="15" xml:space="preserve">Runbook Search</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_46">
+        <path d="M -1364 447.344 L -1241 447.344 C -1238.7909 447.344 -1237 449.13486 -1237 451.344 L -1237 502.344 C -1237 504.55313 -1238.7909 506.344 -1241 506.344 L -1364 506.344 C -1366.2091 506.344 -1368 504.55313 -1368 502.344 L -1368 451.344 C -1368 449.13486 -1366.2091 447.344 -1364 447.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 447.344 L -1241 447.344 C -1238.7909 447.344 -1237 449.13486 -1237 451.344 L -1237 502.344 C -1237 504.55313 -1238.7909 506.344 -1241 506.344 L -1364 506.344 C -1366.2091 506.344 -1368 504.55313 -1368 502.344 L -1368 451.344 C -1368 449.13486 -1366.2091 447.344 -1364 447.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 458.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="12.932" y="15" xml:space="preserve">Runbook Get</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Graphic_45">
+        <path d="M -1364 533.344 L -1241 533.344 C -1238.7909 533.344 -1237 535.13486 -1237 537.344 L -1237 588.344 C -1237 590.5531 -1238.7909 592.344 -1241 592.344 L -1364 592.344 C -1366.2091 592.344 -1368 590.5531 -1368 588.344 L -1368 537.344 C -1368 535.13486 -1366.2091 533.344 -1364 533.344 Z" fill="#ffc0ff"/>
+        <path d="M -1364 533.344 L -1241 533.344 C -1238.7909 533.344 -1237 535.13486 -1237 537.344 L -1237 588.344 C -1237 590.5531 -1238.7909 592.344 -1241 592.344 L -1364 592.344 C -1366.2091 592.344 -1368 590.5531 -1368 588.344 L -1368 537.344 C -1368 535.13486 -1366.2091 533.344 -1364 533.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1363 544.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="4.644" y="15" xml:space="preserve">Patch Generate</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.18" y="33.448" xml:space="preserve">Worker</tspan>
+        </text>
+      </g>
+      <g id="Line_44">
+        <line x1="-1434" y1="46.843994" x2="-1377.9" y2="46.843994" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_43">
+        <line x1="-1434" y1="132.344" x2="-1374.9" y2="132.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_42">
+        <line x1="-1434" y1="218.344" x2="-1374.9" y2="218.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_41">
+        <line x1="-1434" y1="304.344" x2="-1374.9" y2="304.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_40">
+        <line x1="-1437" y1="390.344" x2="-1377.9" y2="390.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_39">
+        <line x1="-1434" y1="476.344" x2="-1374.9" y2="476.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_38">
+        <line x1="-1434" y1="562.344" x2="-1374.9" y2="562.344" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_37">
+        <path d="M -1516 17.343994 L -1438 17.343994 C -1435.7909 17.343994 -1434 19.134855 -1434 21.343994 L -1434 588.344 C -1434 590.5531 -1435.7909 592.344 -1438 592.344 L -1516 592.344 C -1518.2091 592.344 -1520 590.5531 -1520 588.344 L -1520 21.343994 C -1520 19.134855 -1518.2091 17.343994 -1516 17.343994 Z" fill="#c0ffc0"/>
+        <path d="M -1516 17.343994 L -1438 17.343994 C -1435.7909 17.343994 -1434 19.134855 -1434 21.343994 L -1434 588.344 C -1434 590.5531 -1435.7909 592.344 -1438 592.344 L -1516 592.344 C -1518.2091 592.344 -1520 590.5531 -1520 588.344 L -1520 21.343994 C -1520 19.134855 -1518.2091 17.343994 -1516 17.343994 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1515 286.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="15.776" y="15" xml:space="preserve">Phase</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="12.216" y="33.448" xml:space="preserve">Runner</tspan>
+        </text>
+      </g>
+      <g id="Graphic_36">
+        <path d="M -1663.65 -76.65601 L -1601.35 -76.65601 C -1593.9808 -76.65601 -1588 -67.472006 -1588 -56.156006 C -1588 -44.840006 -1593.9808 -35.656006 -1601.35 -35.656006 L -1663.65 -35.656006 C -1671.0192 -35.656006 -1677 -44.840006 -1677 -56.156006 C -1677 -67.472006 -1671.0192 -76.65601 -1663.65 -76.65601 Z" fill="#ff8080"/>
+        <path d="M -1663.65 -76.65601 L -1601.35 -76.65601 C -1593.9808 -76.65601 -1588 -67.472006 -1588 -56.156006 C -1588 -44.840006 -1593.9808 -35.656006 -1601.35 -35.656006 L -1663.65 -35.656006 C -1671.0192 -35.656006 -1677 -44.840006 -1677 -56.156006 C -1677 -67.472006 -1671.0192 -76.65601 -1663.65 -76.65601 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1663.1 -65.380005)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="12.368" y="15" xml:space="preserve">Input</tspan>
+        </text>
+      </g>
+      <g id="Graphic_35">
+        <path d="M -1529 -85.65601 L -1425 -85.65601 C -1422.7909 -85.65601 -1421 -83.86514 -1421 -81.65601 L -1421 -30.656006 C -1421 -28.446867 -1422.7909 -26.656006 -1425 -26.656006 L -1529 -26.656006 C -1531.2091 -26.656006 -1533 -28.446867 -1533 -30.656006 L -1533 -81.65601 C -1533 -83.86514 -1531.2091 -85.65601 -1529 -85.65601 Z" fill="#ffffc0"/>
+        <path d="M -1529 -85.65601 L -1425 -85.65601 C -1422.7909 -85.65601 -1421 -83.86514 -1421 -81.65601 L -1421 -30.656006 C -1421 -28.446867 -1422.7909 -26.656006 -1425 -26.656006 L -1529 -26.656006 C -1531.2091 -26.656006 -1533 -28.446867 -1533 -30.656006 L -1533 -81.65601 C -1533 -83.86514 -1531.2091 -85.65601 -1529 -85.65601 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1528 -74.604)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="6.104" y="15" xml:space="preserve">Orchestrator</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.136" y="33.448" xml:space="preserve">LLM</tspan>
+        </text>
+      </g>
+      <g id="Line_34">
+        <line x1="-1588" y1="-56.156006" x2="-1542.9" y2="-56.156006" marker-end="url(#FilledArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_33">
+        <line x1="-1477" y1="-26.656006" x2="-1477" y2="7.443994" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_32">
+        <path d="M -1167 275.344 L -1063 275.344 C -1060.7909 275.344 -1059 277.13486 -1059 279.344 L -1059 330.344 C -1059 332.55313 -1060.7909 334.344 -1063 334.344 L -1167 334.344 C -1169.2091 334.344 -1171 332.55313 -1171 330.344 L -1171 279.344 C -1171 277.13486 -1169.2091 275.344 -1167 275.344 Z" fill="#ffffc0"/>
+        <path d="M -1167 275.344 L -1063 275.344 C -1060.7909 275.344 -1059 277.13486 -1059 279.344 L -1059 330.344 C -1059 332.55313 -1060.7909 334.344 -1063 334.344 L -1167 334.344 C -1169.2091 334.344 -1171 332.55313 -1171 330.344 L -1171 279.344 C -1171 277.13486 -1169.2091 275.344 -1167 275.344 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1166 286.396)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="9.528" y="15" xml:space="preserve">Synthesizer</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="35.136" y="33.448" xml:space="preserve">LLM</tspan>
+        </text>
+      </g>
+      <g id="Graphic_31">
+        <path d="M -1147.65 381.844 L -1085.35 381.844 C -1077.9808 381.844 -1072 391.028 -1072 402.344 C -1072 413.66 -1077.9808 422.844 -1085.35 422.844 L -1147.65 422.844 C -1155.0192 422.844 -1161 413.66 -1161 402.344 C -1161 391.028 -1155.0192 381.844 -1147.65 381.844 Z" fill="#ff8080"/>
+        <path d="M -1147.65 381.844 L -1085.35 381.844 C -1077.9808 381.844 -1072 391.028 -1072 402.344 C -1072 413.66 -1077.9808 422.844 -1085.35 422.844 L -1147.65 422.844 C -1155.0192 422.844 -1161 413.66 -1161 402.344 C -1161 391.028 -1155.0192 381.844 -1147.65 381.844 Z" stroke="gray" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+        <text transform="translate(-1147.1 393.12)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="5.8400004" y="15" xml:space="preserve">Output</tspan>
+        </text>
+      </g>
+      <g id="Line_30">
+        <line x1="-1115.4538" y1="334.344" x2="-1116.0323" y2="371.94517" marker-end="url(#FilledArrow_Marker_2)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_29">
+        <path d="M -1237 46.518123 L -1202 46.343994 L -1202 305.344 L -1180.8998 305.22273" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_28">
+        <path d="M -1237 132.51812 L -1202 132.344 L -1201 304.344 L -1182.548 304.88512" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_27">
+        <path d="M -1237 219.16986 L -1202 219.344 L -1201 305.344 L -1180.8998 305.22713" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_26">
+        <line x1="-1237" y1="304.844" x2="-1180.9" y2="304.844" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_25">
+        <path d="M -1237 391.16986 L -1202 391.344 L -1201 305.344 L -1180.8998 305.22713" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_24">
+        <path d="M -1237 476.5181 L -1202 476.344 L -1202 304.344 L -1180.8998 304.46526" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_23">
+        <path d="M -1237 563.17314 L -1203 563.344 L -1201 305.344 L -1180.8998 305.22713" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Line_22">
+        <line x1="-1633" y1="25.343994" x2="-1632.6865" y2="-25.756192" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_21">
+        <path d="M -1115 470.344 L -1059 519.844 L -1115 569.344 L -1171 519.844 Z" fill="#c0c0ff"/>
+        <path d="M -1115 470.344 L -1059 519.844 L -1115 569.344 L -1171 519.844 Z" stroke="#0432ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+        <text transform="translate(-1150.88 500.406)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="5.144" y="15" xml:space="preserve">Approval</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="19.816" y="33.448" xml:space="preserve">Gate</tspan>
+        </text>
+      </g>
+      <g id="Line_20">
+        <line x1="-1116.2383" y1="422.844" x2="-1115.7681" y2="459.67736" marker-end="url(#FilledArrow_Marker)" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+      </g>
+      <g id="Graphic_19">
+        <text transform="translate(-1034 501.344)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="15" xml:space="preserve">Human review (approve / reject)</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="33.448" xml:space="preserve">Apply patch only if approved</tspan>
+        </text>
+      </g>
+      <g id="Graphic_18">
+        <text transform="translate(-1034 280.344)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="15" xml:space="preserve">Aggregates worker outputs</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="33.448" xml:space="preserve">Produces incident report</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="51.895996" xml:space="preserve">Create patch proposal</tspan>
+        </text>
+      </g>
+      <g id="Graphic_17">
+        <text transform="translate(-1404 -87)" fill="black">
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="15" xml:space="preserve">Gemini LLM (or offline fallback)</tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="33.448" xml:space="preserve">Produces IncidentTriagePlan with </tspan>
+          <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="0" y="51.895996" xml:space="preserve">Hypothesis, phased tasks, dependencies</tspan>
+        </text>
+      </g>
+      <g id="Group_9">
+        <g id="Graphic_16">
+          <path d="M -1688 25.343994 L -1578 25.343994 C -1573.5817 25.343994 -1570 28.925716 -1570 33.343994 L -1570 80.34399 C -1570 84.76227 -1573.5817 88.34399 -1578 88.34399 L -1688 88.34399 C -1692.4183 88.34399 -1696 84.76227 -1696 80.34399 L -1696 33.343994 C -1696 28.925716 -1692.4183 25.343994 -1688 25.343994 Z" fill="#c0ffff"/>
+          <path d="M -1688 25.343994 L -1578 25.343994 C -1573.5817 25.343994 -1570 28.925716 -1570 33.343994 L -1570 80.34399 C -1570 84.76227 -1573.5817 88.34399 -1578 88.34399 L -1688 88.34399 C -1692.4183 88.34399 -1696 84.76227 -1696 80.34399 L -1696 33.343994 C -1696 28.925716 -1692.4183 25.343994 -1688 25.343994 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75"/>
+          <text transform="translate(-1691 38.395996)" fill="black">
+            <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="41.264" y="15" xml:space="preserve">User</tspan>
+            <tspan font-family="Helvetica Neue" font-size="16" fill="black" x="36.512" y="33.448" xml:space="preserve">Query</tspan>
+          </text>
+        </g>
+        <g id="Group_10">
+          <g id="Graphic_15">
+            <path d="M -1690.9305 44.51933 L -1675.9054 44.51933 L -1675.9054 39.586624 C -1675.9054 39.586624 -1677.361 37.11995 -1680.3244 36.332783 L -1686.0954 36.332783 C -1688.851 37.172215 -1690.9823 39.953755 -1690.9823 39.953752 L -1690.9305 44.51933 L -1690.9305 44.51933 Z" fill="#c0ffff"/>
+            <path d="M -1690.9305 44.51933 L -1675.9054 44.51933 L -1675.9054 39.586624 C -1675.9054 39.586624 -1677.361 37.11995 -1680.3244 36.332783 L -1686.0954 36.332783 C -1688.851 37.172215 -1690.9823 39.953755 -1690.9823 39.953752 L -1690.9305 44.51933 L -1690.9305 44.51933 Z" stroke="black" stroke-linecap="butt" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+          <g id="Line_14">
+            <line x1="-1687.655" y1="41.84332" x2="-1687.655" y2="44.25682" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.5"/>
+          </g>
+          <g id="Line_13">
+            <line x1="-1678.9731" y1="41.895695" x2="-1678.9731" y2="44.414355" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_12">
+            <ellipse cx="-1683.1843" cy="32.930594" rx="3.37962334901598" ry="3.41127117905549" fill="#c0ffff"/>
+            <ellipse cx="-1683.1843" cy="32.930594" rx="3.37962334901598" ry="3.41127117905549" stroke="black" stroke-linecap="butt" stroke-linejoin="miter" stroke-width="1.5"/>
+          </g>
+          <g id="Graphic_11">
+            <path d="M -1686.284 33.648716 C -1686.284 33.64871 -1684.5284 32.120974 -1682.93 32.51079 C -1681.3316 32.90059 -1680.045 32.074377 -1680.045 32.074377 C -1679.8891 33.13737 -1680.0189 34.43588 -1680.9547 35.590815 C -1680.9547 35.59081 -1680.279 36.06311 -1680.279 36.535414 C -1680.279 37.00771 -1680.201 37.716165 -1680.903 38.42462 C -1681.6048 39.133067 -1684.3343 39.21178 -1685.1142 38.42462 C -1685.894 37.637443 -1685.894 37.27031 -1685.894 36.745115 C -1685.894 36.219915 -1685.5303 35.957946 -1685.1142 35.53792 C -1685.7899 35.17078 -1686.6733 34.042297 -1686.284 33.648716 L -1686.284 33.648716 Z" fill="#c0ffff"/>
+            <path d="M -1686.284 33.648716 C -1686.284 33.64871 -1684.5284 32.120974 -1682.93 32.51079 C -1681.3316 32.90059 -1680.045 32.074377 -1680.045 32.074377 C -1679.8891 33.13737 -1680.0189 34.43588 -1680.9547 35.590815 C -1680.9547 35.59081 -1680.279 36.06311 -1680.279 36.535414 C -1680.279 37.00771 -1680.201 37.716165 -1680.903 38.42462 C -1681.6048 39.133067 -1684.3343 39.21178 -1685.1142 38.42462 C -1685.894 37.637443 -1685.894 37.27031 -1685.894 36.745115 C -1685.894 36.219915 -1685.5303 35.957946 -1685.1142 35.53792 C -1685.7899 35.17078 -1686.6733 34.042297 -1686.284 33.648716 L -1686.284 33.648716 Z" stroke="black" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+          </g>
+        </g>
+      </g>
+      <g id="Group_2">
+        <title>General - User</title>
+        <g id="Group_4">
+          <g id="Graphic_8">
+            <path d="M -1111.2729 585.05134 L -1103.2142 591.3344 L -1103.2142 593.04174 C -1103.2142 597.48084 -1106.8338 601.0321 -1111.2729 601.0321 C -1115.712 601.0321 -1119.3316 597.48084 -1119.3316 593.04174 L -1119.3316 591.3344 Z" fill="#666"/>
+          </g>
+          <g id="Graphic_7">
+            <path d="M -1106.6972 603.2858 C -1101.6435 603.2858 -1097.4775 606.35906 -1097.4775 611.4128 L -1097.4775 621.5203 L -1102.7362 621.5203 L -1102.7362 614.41774 L -1103.624 614.41774 L -1103.624 621.5203 L -1118.6487 621.5203 L -1118.6487 614.41774 L -1119.5365 614.41774 L -1119.5365 621.5203 L -1125 621.5203 L -1125 611.4128 C -1125 606.35906 -1120.9024 603.2858 -1115.7803 603.2858 Z" fill="#666"/>
+          </g>
+          <g id="Graphic_6">
+            <path d="M -1111.2729 583.344 C -1106.8338 583.344 -1103.2142 586.8953 -1103.2142 591.3344 C -1103.2142 595.7735 -1106.8338 599.3248 -1111.2729 599.3248 C -1115.712 599.3248 -1119.3316 595.7735 -1119.3316 591.3344 C -1119.3316 586.9636 -1115.712 583.344 -1111.2729 583.344 Z" fill="#666"/>
+          </g>
+          <g id="Graphic_5">
+            <path d="M -1106.6972 601.5785 C -1101.6435 601.5785 -1097.4775 604.6517 -1097.4775 609.70546 L -1097.4775 619.813 L -1102.7362 619.813 L -1102.7362 612.7104 L -1103.624 612.7104 L -1103.624 619.813 L -1118.6487 619.813 L -1118.6487 612.7104 L -1119.5365 612.7104 L -1119.5365 619.813 L -1125 619.813 L -1125 609.70546 C -1125 604.6517 -1120.9024 601.5785 -1115.7803 601.5785 Z" fill="#666"/>
+          </g>
+        </g>
+        <g id="Graphic_3">
+          <rect x="-1121.8243" y="621.5203" width="21.171127" height="15.02467" fill="#666"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

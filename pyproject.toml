@@ -1,7 +1,7 @@
 [project]
 name = "sre-agent"
 version = "0.1.0"
-description = "Add your description here"
+description = "Domain-specific MCP server for production incident triage. Orchestrates logs, metrics, deploys, runbooks, and patch generation into a structured AI-powered investigation workflow with human approval gates."
 readme = "README.md"
 requires-python = ">=3.14.0"
 dependencies = [

@@ -6,7 +6,7 @@ from typing import List
 from fastmcp import Client
 from google.genai import types
 
-from settings import settings
+from mcp_client.src.settings import settings
 
 from mcp_client.src.utils.llm_utils import (
     LLMClient,

@@ -12,10 +12,8 @@ class DeploysListWorker(BaseWorker):
 
     async def run(self, task: Task, context_id: str) -> WorkerResult:
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.deploys_list,
+                self.tool_gateway.deploys_list,
                 context_id=context_id,
             )
             deploys = raw if isinstance(raw, list) else [raw]

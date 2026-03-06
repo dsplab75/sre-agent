@@ -6,7 +6,7 @@ import opik
 from google import genai
 from opik.integrations.genai import track_genai
 
-from settings import settings
+from mcp_client.src.settings import settings
 
 
 def configure_opik():

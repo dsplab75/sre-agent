@@ -14,12 +14,9 @@ class RunbooksSearchWorker(BaseWorker):
         params = self._params(task)
         query = params.get("query", task.description)
         limit = int(params.get("limit", "5"))
-
         try:
-            from mcp_server.src.mcp_tools import sre_guardian
-
             raw = await asyncio.to_thread(
-                sre_guardian.runbooks_search_tool,
+                self.tool_gateway.runbooks_search,
                 context_id=context_id,
                 query=query,
                 limit=limit,
